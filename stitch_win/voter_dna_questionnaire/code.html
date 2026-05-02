@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Voter DNA Questionnaire | VOTESMART DNA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Public+Sans:wght@400;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#131b2e",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-error": "#ffffff",
+                        "on-background": "#0b1c30",
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "outline": "#76777d",
+                        "tertiary-container": "#2a1700",
+                        "on-secondary-container": "#006172",
+                        "primary-fixed": "#dae2fd",
+                        "surface-container-low": "#eff4ff",
+                        "secondary-fixed-dim": "#4cd7f6",
+                        "surface-variant": "#d3e4fe",
+                        "surface-container-high": "#dce9ff",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "inverse-surface": "#213145",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#57dffe",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#000000",
+                        "surface-tint": "#565e74",
+                        "inverse-on-surface": "#eaf1ff",
+                        "on-primary-container": "#7c839b",
+                        "primary": "#000000",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "inverse-primary": "#bec6e0",
+                        "tertiary-fixed": "#ffddb8",
+                        "primary-container": "#131b2e",
+                        "secondary": "#00687a",
+                        "on-surface": "#0b1c30",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c6c6cd",
+                        "on-surface-variant": "#45464d",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed": "#001f26",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#d3e4fe",
+                        "surface-container": "#e5eeff",
+                        "background": "#f8f9ff",
+                        "surface": "#f8f9ff",
+                        "on-tertiary-container": "#b87500",
+                        "surface-bright": "#f8f9ff",
+                        "surface-dim": "#cbdbf5",
+                        "secondary-fixed": "#acedff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#2a1700"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "8px",
+                        "gutter": "24px",
+                        "xl": "64px",
+                        "lg": "40px",
+                        "sm": "16px",
+                        "base": "4px",
+                        "md": "24px",
+                        "margin": "32px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Public Sans"],
+                        "body-lg": ["Public Sans"],
+                        "h1": ["Inter"],
+                        "h3": ["Inter"],
+                        "h2": ["Inter"],
+                        "label-caps": ["Space Grotesk"],
+                        "data-mono": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "h2": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "data-mono": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .dna-gradient {
+            background: linear-gradient(90deg, #0d9488 0%, #3b82f6 100%);
+        }
+        .active-ring {
+            box-shadow: 0 0 0 4px rgba(13, 148, 136, 0.15);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full flex justify-between items-center px-6 h-16 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm z-50">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-teal-600 dark:text-teal-400" data-icon="dna">genetics</span>
+<h1 class="text-lg font-black tracking-tighter text-slate-900 dark:text-white uppercase font-sans">VOTESMART DNA</h1>
+</div>
+<button class="text-slate-500 dark:text-slate-400 hover:opacity-80 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 pb-32 px-margin max-w-3xl mx-auto w-full">
+<!-- Progress Section -->
+<div class="mb-lg">
+<div class="flex justify-between items-end mb-sm">
+<span class="font-label-caps text-label-caps text-on-surface-variant">STEP 2 OF 5</span>
+<span class="font-data-mono text-data-mono text-teal-600 font-bold">DNA SEQUENCING: 40%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full dna-gradient w-[40%] rounded-full"></div>
+</div>
+</div>
+<!-- Question Section -->
+<div class="space-y-md">
+<h2 class="font-h2 text-h2 text-on-surface tracking-tight mb-lg">
+                How do you typically consume news about elections?
+            </h2>
+<!-- Options Grid -->
+<div class="grid grid-cols-1 gap-sm">
+<!-- Option 1 -->
+<button class="flex items-center p-md bg-surface-container-lowest border border-outline-variant rounded-xl text-left hover:border-teal-500 hover:bg-surface-bright transition-all group active-ring">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center mr-md group-hover:bg-teal-50 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-teal-600" data-icon="share">share</span>
+</div>
+<div class="flex-grow">
+<span class="font-h3 text-body-lg font-semibold block">Social Media Feeds</span>
+<p class="text-on-surface-variant text-sm mt-1">X/Twitter, Facebook, Instagram, or TikTok trends</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-teal-500" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</button>
+<!-- Option 2 -->
+<button class="flex items-center p-md bg-surface-container-lowest border border-outline-variant rounded-xl text-left hover:border-teal-500 hover:bg-surface-bright transition-all group">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center mr-md group-hover:bg-teal-50 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-teal-600" data-icon="newspaper">newspaper</span>
+</div>
+<div class="flex-grow">
+<span class="font-h3 text-body-lg font-semibold block">Trusted News Portals</span>
+<p class="text-on-surface-variant text-sm mt-1">Directly visiting major journalism outlets or apps</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-teal-500" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</button>
+<!-- Option 3 -->
+<button class="flex items-center p-md bg-surface-container-lowest border border-outline-variant rounded-xl text-left hover:border-teal-500 hover:bg-surface-bright transition-all group">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center mr-md group-hover:bg-teal-50 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-teal-600" data-icon="forum">forum</span>
+</div>
+<div class="flex-grow">
+<span class="font-h3 text-body-lg font-semibold block">Personal Discussions</span>
+<p class="text-on-surface-variant text-sm mt-1">Conversations with friends, family, or colleagues</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-teal-500" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</button>
+<!-- Option 4 -->
+<button class="flex items-center p-md bg-surface-container-lowest border border-outline-variant rounded-xl text-left hover:border-teal-500 hover:bg-surface-bright transition-all group">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center mr-md group-hover:bg-teal-50 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-teal-600" data-icon="block">block</span>
+</div>
+<div class="flex-grow">
+<span class="font-h3 text-body-lg font-semibold block">I don't follow news closely</span>
+<p class="text-on-surface-variant text-sm mt-1">Focusing more on election day or specific key issues</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-teal-500" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</button>
+</div>
+</div>
+<!-- Visual Context Card -->
+<div class="mt-xl glass-panel p-md rounded-2xl flex items-center gap-md border border-slate-200">
+<div class="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0">
+<img alt="Information stream" class="w-full h-full object-cover" data-alt="Abstract visualization of data nodes connecting like a digital nervous system with soft teal and navy pulses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMGhtr8sIiFVLnZ9p-owKAEtPJU3EKopZ6n4m-xZq7XRdY3wUQW5dLaY7Nh9ul6lUaVZhCP6XC08rFD1SJndrcK3TerLxb0OqGjo4ZLwaACEpbeuxtMOXQdCPPeWOmOIiqgOb_tV7eKhskm_01KxYwEzrzbb1zEunCqCPrr6BS-Uw7WyPzWeIAtvO1buPLbn-tRT9KL3T9_N66xyJHYsivB9vyvsn0txp_5lgB1VlEwDYEK1feyr5oOl1twKzi1fYQnhvRMGTUi5xp"/>
+</div>
+<div>
+<p class="text-sm font-semibold text-on-surface uppercase tracking-wider mb-1 font-label-caps">Why this matters?</p>
+<p class="text-sm text-on-surface-variant leading-relaxed">Your media diet influences how you perceive candidate data. We use this to calibrate your simulation's information bias factor.</p>
+</div>
+</div>
+</main>
+<!-- Navigation Footer -->
+<footer class="fixed bottom-0 w-full bg-slate-50 border-t border-slate-200 p-gutter flex justify-between items-center z-50">
+<button class="px-md py-3 text-slate-600 font-semibold hover:bg-slate-100 rounded-xl transition-colors">
+            Back
+        </button>
+<button class="px-xl py-3 dna-gradient text-white font-bold rounded-xl shadow-lg active:scale-95 transition-all">
+            Continue
+        </button>
+</footer>
+<!-- Suppressed BottomNavBar as it's a transactional flow -->
+</body></html>

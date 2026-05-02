@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Voter DNA Profile - VOTESMART DNA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Public+Sans:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#131b2e",
+                    "primary-fixed-dim": "#bec6e0",
+                    "on-error": "#ffffff",
+                    "on-background": "#0b1c30",
+                    "on-secondary-fixed-variant": "#004e5c",
+                    "outline": "#76777d",
+                    "tertiary-container": "#2a1700",
+                    "on-secondary-container": "#006172",
+                    "primary-fixed": "#dae2fd",
+                    "surface-container-low": "#eff4ff",
+                    "secondary-fixed-dim": "#4cd7f6",
+                    "surface-variant": "#d3e4fe",
+                    "surface-container-high": "#dce9ff",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "inverse-surface": "#213145",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#57dffe",
+                    "on-tertiary": "#ffffff",
+                    "tertiary": "#000000",
+                    "surface-tint": "#565e74",
+                    "inverse-on-surface": "#eaf1ff",
+                    "on-primary-container": "#7c839b",
+                    "primary": "#000000",
+                    "tertiary-fixed-dim": "#ffb95f",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "inverse-primary": "#bec6e0",
+                    "tertiary-fixed": "#ffddb8",
+                    "primary-container": "#131b2e",
+                    "secondary": "#00687a",
+                    "on-surface": "#0b1c30",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#c6c6cd",
+                    "on-surface-variant": "#45464d",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed": "#001f26",
+                    "on-secondary": "#ffffff",
+                    "surface-container-highest": "#d3e4fe",
+                    "surface-container": "#e5eeff",
+                    "background": "#f8f9ff",
+                    "surface": "#f8f9ff",
+                    "on-tertiary-container": "#b87500",
+                    "surface-bright": "#f8f9ff",
+                    "surface-dim": "#cbdbf5",
+                    "secondary-fixed": "#acedff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed": "#2a1700"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "8px",
+                    "gutter": "24px",
+                    "xl": "64px",
+                    "lg": "40px",
+                    "sm": "16px",
+                    "base": "4px",
+                    "md": "24px",
+                    "margin": "32px"
+            },
+            "fontFamily": {
+                    "body-md": ["Public Sans"],
+                    "body-lg": ["Public Sans"],
+                    "h1": ["Inter"],
+                    "h3": ["Inter"],
+                    "h2": ["Inter"],
+                    "label-caps": ["Space Grotesk"],
+                    "data-mono": ["Space Grotesk"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "h2": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "data-mono": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .teal-glow {
+            box-shadow: 0 0 20px rgba(0, 104, 122, 0.15);
+        }
+        .dna-segment {
+            height: 4px;
+            border-radius: 2px;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full flex justify-between items-center px-6 h-16 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm z-50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-teal-600 dark:text-teal-400" data-icon="dna">genetics</span>
+<span class="text-lg font-black tracking-tighter text-slate-900 dark:text-white uppercase font-sans">VOTESMART DNA</span>
+</div>
+<nav class="hidden md:flex gap-8">
+<a class="text-slate-500 dark:text-slate-400 hover:opacity-80 transition-opacity font-sans font-bold tracking-tight" href="#">Home</a>
+<a class="text-slate-500 dark:text-slate-400 hover:opacity-80 transition-opacity font-sans font-bold tracking-tight" href="#">Simulation</a>
+<a class="text-teal-600 dark:text-teal-400 hover:opacity-80 transition-opacity font-sans font-bold tracking-tight" href="#">Profile</a>
+</nav>
+<button class="md:hidden text-slate-900">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</header>
+<main class="pt-24 px-margin max-w-7xl mx-auto">
+<!-- Hero Header -->
+<section class="mb-lg">
+<div class="inline-flex items-center gap-2 bg-secondary-container px-3 py-1 rounded-full mb-4">
+<span class="material-symbols-outlined text-on-secondary-container text-sm" data-icon="verified_user" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span class="font-label-caps text-label-caps text-on-secondary-container uppercase">Simulation Profile Active</span>
+</div>
+<h1 class="font-h1 text-h1 text-on-background max-w-3xl">
+                Your Voter DNA is: <span class="text-secondary">Influence-Sensitive</span>
+</h1>
+</section>
+<!-- Main Bento Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- DNA Visualization Helix Block -->
+<div class="lg:col-span-4 bg-surface-container-lowest rounded-xl p-md border border-outline-variant shadow-sm flex flex-col justify-between teal-glow">
+<div>
+<h3 class="font-h3 text-h3 mb-xs">Genetic Map</h3>
+<p class="font-body-md text-on-surface-variant text-sm mb-md">Interactive sequencing of your civic identity</p>
+</div>
+<div class="relative h-64 flex items-center justify-center py-sm">
+<!-- Abstract DNA Representation -->
+<div class="w-full flex flex-col gap-3">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="psychology">psychology</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between mb-1">
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase">Decision Style</span>
+<span class="font-data-mono text-data-mono text-secondary">82%</span>
+</div>
+<div class="w-full bg-surface-variant h-1 rounded-full overflow-hidden">
+<div class="bg-secondary h-full" style="width: 82%"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="newspaper">newspaper</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between mb-1">
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase">Media Literacy</span>
+<span class="font-data-mono text-data-mono text-secondary">41%</span>
+</div>
+<div class="w-full bg-surface-variant h-1 rounded-full overflow-hidden">
+<div class="bg-secondary h-full" style="width: 41%"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="groups">groups</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between mb-1">
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase">Civic Engagement</span>
+<span class="font-data-mono text-data-mono text-secondary">68%</span>
+</div>
+<div class="w-full bg-surface-variant h-1 rounded-full overflow-hidden">
+<div class="bg-secondary h-full" style="width: 68%"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="visibility">visibility</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between mb-1">
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase">Awareness</span>
+<span class="font-data-mono text-data-mono text-secondary">55%</span>
+</div>
+<div class="w-full bg-surface-variant h-1 rounded-full overflow-hidden">
+<div class="bg-secondary h-full" style="width: 55%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-md pt-md border-t border-outline-variant">
+<button class="w-full py-3 bg-secondary text-on-secondary rounded-lg font-label-caps text-label-caps uppercase tracking-widest hover:opacity-90 transition-opacity">
+                        Download Full Sequence
+                    </button>
+</div>
+</div>
+<!-- Profile Narrative & Radar Chart Section -->
+<div class="lg:col-span-8 flex flex-col gap-gutter">
+<!-- Persona Card -->
+<div class="glass-panel rounded-xl p-md border border-outline-variant relative overflow-hidden flex-1">
+<div class="absolute -right-12 -top-12 w-64 h-64 bg-secondary/5 rounded-full blur-3xl"></div>
+<div class="relative z-10">
+<span class="font-label-caps text-label-caps text-secondary uppercase mb-2 block">Voter Persona Summary</span>
+<p class="font-body-lg text-body-lg text-on-background max-w-2xl">
+                            You are thoughtful but can be swayed by high-frequency social media campaigns. You value community impact over individual gain. Your decision-making process relies heavily on social proof and narrative coherence rather than raw policy data.
+                        </p>
+<div class="mt-md grid grid-cols-1 md:grid-cols-2 gap-sm">
+<div class="bg-surface-container p-sm rounded-lg border border-outline-variant/30">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="trending_up">trending_up</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Key Strength</span>
+</div>
+<p class="text-on-surface font-body-md font-semibold">High Empathy/Social Consciousness</p>
+</div>
+<div class="bg-surface-container p-sm rounded-lg border border-outline-variant/30">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-error text-sm" data-icon="report">report</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Vulnerability</span>
+</div>
+<p class="text-on-surface font-body-md font-semibold">Susceptible to Micro-Targeting</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Simulation Entry Block -->
+<div class="bg-primary-container text-on-primary rounded-xl p-md border border-slate-800 shadow-xl flex flex-col md:flex-row items-center justify-between gap-md relative overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover opacity-20 group-hover:scale-105 transition-transform duration-700" data-alt="abstract digital 3D network of lines and nodes representing data flow and connectivity in deep navy and electric blue" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD98zd0oKIeJPrsRmRwOq_VliN2GcbVaojk3TNlymjflJD4jpB_l690sJHiNoaD-xdBfBJpTunzI0b-Efi9sPdvvwbAP-XfLoa8JVyws8BwbwUNjNyXy8xeHBC1ctNRNpiaiGHGybNcmaT4bBPISa7bI5piP-lrXm8Lq1n-TWWOpsoR9FRjuEPuiMN0qaXuUGJPJKKqo6sXEaaqK47Ds5X8uNGtglO2RaeKYF-gBeekYXu7DnbpRpOPTZy3RY2ZdLoEr9lBPSBmc9d5"/>
+<div class="relative z-10 max-w-md">
+<h3 class="font-h3 text-h3 text-white mb-2">Ready for Stress-Testing?</h3>
+<p class="font-body-md text-primary-fixed-dim">Apply your DNA to the current election cycle. See how campaigns are specifically designed to influence your profile.</p>
+</div>
+<div class="relative z-10 w-full md:w-auto">
+<button class="w-full md:w-auto px-lg py-md bg-secondary-container text-on-secondary-container rounded-lg font-h3 text-h3 flex items-center justify-center gap-3 hover:scale-105 transition-transform">
+                            Enter the Simulation
+                            <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Data Breakdown Sub-Section -->
+<section class="mt-lg">
+<h2 class="font-h2 text-h2 mb-md">Sequence Integrity</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Metric 1 -->
+<div class="bg-surface-container-low p-sm rounded-xl border border-outline-variant">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="id_badge">id_card</span>
+<span class="font-data-mono text-[10px] text-on-surface-variant">VSD-0041</span>
+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-1">Awareness</div>
+<div class="font-h3 text-h3 mb-2">Moderate</div>
+<div class="flex gap-1">
+<div class="dna-segment flex-1 bg-secondary"></div>
+<div class="dna-segment flex-1 bg-secondary"></div>
+<div class="dna-segment flex-1 bg-secondary"></div>
+<div class="dna-segment flex-1 bg-surface-variant"></div>
+<div class="dna-segment flex-1 bg-surface-variant"></div>
+</div>
+</div>
+<!-- Metric 2 -->
+<div class="bg-surface-container-low p-sm rounded-xl border border-outline-variant">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="query_stats">query_stats</span>
+<span class="font-data-mono text-[10px] text-on-surface-variant">VSD-0042</span>
+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-1">Media Literacy</div>
+<div class="font-h3 text-h3 mb-2">Critical</div>
+<div class="flex gap-1">
+<div class="dna-segment flex-1 bg-error"></div>
+<div class="dna-segment flex-1 bg-error"></div>
+<div class="dna-segment flex-1 bg-surface-variant"></div>
+<div class="dna-segment flex-1 bg-surface-variant"></div>
+<div class="dna-segment flex-1 bg-surface-variant"></div>
+</div>
+</div>
+<!-- Metric 3 -->
+<div class="bg-surface-container-low p-sm rounded-xl border border-outline-variant">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="fact_check">fact_check</span>
+<span class="font-data-mono text-[10px] text-on-surface-variant">VSD-0043</span>
+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-1">Decision Style</div>
+<div class="font-h3 text-h3 mb-2">Narrative</div>
+<div class="flex gap-1">
+<div class="dna-segment flex-1 bg-secondary"></div>
+<div class="dna-segment flex-1 bg-secondary"></div>
+<div class="dna-segment flex-1 bg-secondary"></div>
+<div class="dna-segment flex-1 bg-secondary"></div>
+<div class="dna-segment flex-1 bg-surface-variant"></div>
+</div>
+</div>
+<!-- Metric 4 -->
+<div class="bg-surface-container-low p-sm rounded-xl border border-outline-variant">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="hub">hub</span>
+<span class="font-data-mono text-[10px] text-on-surface-variant">VSD-0044</span>
+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-1">Engagement</div>
+<div class="font-h3 text-h3 mb-2">Hyper-Local</div>
+<div class="flex gap-1">
+<div class="dna-segment flex-1 bg-secondary"></div>
+<div class="dna-segment flex-1 bg-secondary"></div>
+<div class="dna-segment flex-1 bg-secondary"></div>
+<div class="dna-segment flex-1 bg-surface-variant"></div>
+<div class="dna-segment flex-1 bg-surface-variant"></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 shadow-[0_-4px_12px_rgba(0,0,0,0.05)] md:hidden">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-teal-500 dark:hover:text-teal-300 transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[10px] font-semibold uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-teal-500 dark:hover:text-teal-300 transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="query_stats">query_stats</span>
+<span class="text-[10px] font-semibold uppercase tracking-widest mt-1">Simulation</span>
+</a>
+<a class="flex flex-col items-center justify-center text-teal-600 dark:text-teal-400 bg-teal-50 dark:bg-teal-900/30 rounded-xl px-4 py-1 transition-all duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="text-[10px] font-semibold uppercase tracking-widest mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

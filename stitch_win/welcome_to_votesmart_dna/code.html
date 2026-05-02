@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VOTESMART DNA - Welcome</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Public+Sans:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#131b2e",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-error": "#ffffff",
+                        "on-background": "#0b1c30",
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "outline": "#76777d",
+                        "tertiary-container": "#2a1700",
+                        "on-secondary-container": "#006172",
+                        "primary-fixed": "#dae2fd",
+                        "surface-container-low": "#eff4ff",
+                        "secondary-fixed-dim": "#4cd7f6",
+                        "surface-variant": "#d3e4fe",
+                        "surface-container-high": "#dce9ff",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "inverse-surface": "#213145",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#57dffe",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#000000",
+                        "surface-tint": "#565e74",
+                        "inverse-on-surface": "#eaf1ff",
+                        "on-primary-container": "#7c839b",
+                        "primary": "#000000",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "inverse-primary": "#bec6e0",
+                        "tertiary-fixed": "#ffddb8",
+                        "primary-container": "#131b2e",
+                        "secondary": "#00687a",
+                        "on-surface": "#0b1c30",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c6c6cd",
+                        "on-surface-variant": "#45464d",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed": "#001f26",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#d3e4fe",
+                        "surface-container": "#e5eeff",
+                        "background": "#f8f9ff",
+                        "surface": "#f8f9ff",
+                        "on-tertiary-container": "#b87500",
+                        "surface-bright": "#f8f9ff",
+                        "surface-dim": "#cbdbf5",
+                        "secondary-fixed": "#acedff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#2a1700"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "8px",
+                        "gutter": "24px",
+                        "xl": "64px",
+                        "lg": "40px",
+                        "sm": "16px",
+                        "base": "4px",
+                        "md": "24px",
+                        "margin": "32px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Public Sans"],
+                        "body-lg": ["Public Sans"],
+                        "h1": ["Inter"],
+                        "h3": ["Inter"],
+                        "h2": ["Inter"],
+                        "label-caps": ["Space Grotesk"],
+                        "data-mono": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "h2": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "data-mono": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .deep-glow-teal {
+            box-shadow: 0 10px 40px -10px rgba(0, 104, 122, 0.3);
+        }
+        .dna-gradient {
+            background: linear-gradient(135deg, #00687a 0%, #4cd7f6 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full flex justify-between items-center px-6 h-16 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-md z-50 border-b border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-teal-600" data-icon="dna">genetics</span>
+<span class="text-lg font-black tracking-tighter text-slate-900 dark:text-white uppercase font-sans">VOTESMART DNA</span>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-teal-600 dark:text-teal-400 font-sans font-bold tracking-tight hover:opacity-80 transition-opacity" href="#">Home</a>
+<a class="text-slate-500 dark:text-slate-400 font-sans font-bold tracking-tight hover:opacity-80 transition-opacity" href="#">Simulation</a>
+<a class="text-slate-500 dark:text-slate-400 font-sans font-bold tracking-tight hover:opacity-80 transition-opacity" href="#">Profile</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-500" data-icon="search">search</span>
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-600" data-icon="person">person</span>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-margin max-w-7xl mx-auto">
+<!-- Hero Section -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center min-h-[618px]">
+<div class="lg:col-span-6 space-y-lg">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary-container/30 border border-secondary/20">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="security" style="font-variation-settings: 'FILL' 1;">security</span>
+<span class="text-label-caps font-label-caps text-on-secondary-container">INSTITUTIONAL GRADE AI</span>
+</div>
+<h1 class="text-h1 font-h1 text-on-background leading-tight">
+                    How your behavior <br/>
+<span class="text-secondary italic">shapes democracy.</span>
+</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-xl">
+                    Experience an AI-powered election simulation tailored to your Voter DNA. Discover the genetic markers of your political influence through high-precision data modeling.
+                </p>
+<div class="flex flex-col sm:flex-row gap-md pt-xs">
+<button class="px-8 py-4 dna-gradient text-white rounded-xl font-bold flex items-center justify-center gap-3 deep-glow-teal active:scale-95 duration-150 transition-all">
+<span>Start My Journey</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="px-8 py-4 border-2 border-primary-container text-on-primary-fixed rounded-xl font-bold flex items-center justify-center gap-3 hover:bg-surface-container-low transition-colors active:scale-95 duration-150">
+<span>Learn How it Works</span>
+</button>
+</div>
+</div>
+<div class="lg:col-span-6 relative flex items-center justify-center">
+<!-- Abstract DNA / Ballot Visual -->
+<div class="relative w-full aspect-square max-w-md lg:max-w-none">
+<div class="absolute inset-0 bg-secondary/5 rounded-full blur-3xl"></div>
+<div class="relative glass-panel rounded-[2rem] p-8 overflow-hidden aspect-square flex items-center justify-center border border-white/50 shadow-2xl">
+<img class="w-full h-full object-cover rounded-2xl opacity-90" data-alt="Futuristic glowing ballot box with digital DNA helix data streams flowing into it in a high-tech dark blue environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkqiA5KWLYnQeV55VCLynXRsWrbol7Fy0sFjckdAXkrUVD0HG58WSsv2UYiHEkxz06TqZYMXqpr06-WNKGPYtzxkwvfav0-cq9NrClsRR4va_pU-IgA0dZNZJUQKvf0Nt6G0HMrf8HqR4xFyAfoMCkMnt9T_5OzuN9uVe1mRQprRuRrjl5B79x4nTHLoYNLpxY4sNGAAxnu43wePImzPoFj3Ekerz7-xHNDDwf-8xYd623cy-7jN6_ytPwlGqP0isv6uGd6_e4wr1p"/>
+<!-- Floating Glass Modules -->
+<div class="absolute top-8 right-8 glass-panel px-4 py-3 rounded-xl border border-white/40 shadow-lg">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg dna-gradient flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="insights">insights</span>
+</div>
+<div>
+<p class="text-label-caps font-label-caps text-secondary opacity-70">MATCH RATE</p>
+<p class="text-data-mono font-data-mono font-bold">98.4% PRECISION</p>
+</div>
+</div>
+</div>
+<div class="absolute bottom-12 left-8 glass-panel px-4 py-3 rounded-xl border border-white/40 shadow-lg">
+<div class="flex items-center gap-3">
+<div class="w-3 h-3 rounded-full bg-error animate-pulse"></div>
+<span class="text-data-mono font-data-mono font-bold">LIVE SIMULATION ACTIVE</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid Info Section -->
+<section class="mt-xl grid grid-cols-1 md:grid-cols-3 gap-md">
+<div class="p-md rounded-2xl bg-surface-container border border-outline-variant/30 flex flex-col gap-sm">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="biometrics">fingerprint</span>
+<h3 class="text-h3 font-h3">Genetic Profiling</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">We analyze thousands of civic data points to build your unique Voter DNA sequence, revealing hidden biases and strengths.</p>
+</div>
+<div class="p-md rounded-2xl bg-surface-container-high border border-outline-variant/30 flex flex-col gap-sm">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="rebase_edit">rebase_edit</span>
+<h3 class="text-h3 font-h3">Branching Paths</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">Every decision you make branches into new election outcomes. Test how small shifts in policy impact national stability.</p>
+</div>
+<div class="p-md rounded-2xl bg-on-primary-fixed text-white flex flex-col gap-sm shadow-xl">
+<span class="material-symbols-outlined text-secondary-fixed text-3xl" data-icon="verified">verified</span>
+<h3 class="text-h3 font-h3">Verifiable Truth</h3>
+<p class="text-body-md font-body-md opacity-80">Built on open-source democratic datasets and transparent AI models. Trust is our core sequence.</p>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 shadow-[0_-4px_12px_rgba(0,0,0,0.05)] rounded-t-2xl">
+<button class="flex flex-col items-center justify-center text-teal-600 dark:text-teal-400 bg-teal-50 dark:bg-teal-900/30 rounded-xl px-4 py-1 transition-all duration-300 ease-in-out">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[10px] font-semibold uppercase tracking-widest font-label-caps">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-teal-500 transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="query_stats">query_stats</span>
+<span class="text-[10px] font-semibold uppercase tracking-widest font-label-caps">Simulation</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-teal-500 transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[10px] font-semibold uppercase tracking-widest font-label-caps">Profile</span>
+</button>
+</nav>
+<!-- FAB (Suppressed for this splash screen as per rule "Suppress on Transactional/Success/Splash") -->
+</body></html>

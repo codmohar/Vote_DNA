@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Public+Sans:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#4cd7f6",
+                        "on-surface": "#0b1c30",
+                        "tertiary-container": "#2a1700",
+                        "on-tertiary-fixed": "#2a1700",
+                        "surface-variant": "#d3e4fe",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "secondary": "#00687a",
+                        "primary": "#000000",
+                        "on-tertiary-container": "#b87500",
+                        "inverse-primary": "#bec6e0",
+                        "on-primary-fixed": "#131b2e",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#eaf1ff",
+                        "secondary-container": "#57dffe",
+                        "on-primary-container": "#7c839b",
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "on-secondary-fixed": "#001f26",
+                        "on-background": "#0b1c30",
+                        "outline": "#76777d",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#006172",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "primary-container": "#131b2e",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#d3e4fe",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#dae2fd",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#213145",
+                        "tertiary": "#000000",
+                        "secondary-fixed": "#acedff",
+                        "on-error": "#ffffff",
+                        "background": "#f8f9ff",
+                        "surface-dim": "#cbdbf5",
+                        "surface-tint": "#565e74",
+                        "outline-variant": "#c6c6cd",
+                        "surface-bright": "#f8f9ff",
+                        "on-surface-variant": "#45464d",
+                        "surface": "#f8f9ff",
+                        "surface-container": "#e5eeff",
+                        "surface-container-low": "#eff4ff",
+                        "tertiary-fixed": "#ffddb8",
+                        "surface-container-high": "#dce9ff",
+                        "primary-fixed-dim": "#bec6e0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "40px",
+                        "margin": "32px",
+                        "xl": "64px",
+                        "xs": "8px",
+                        "md": "24px",
+                        "gutter": "24px",
+                        "base": "4px",
+                        "sm": "16px"
+                    },
+                    "fontFamily": {
+                        "data-mono": ["Space Grotesk"],
+                        "h1": ["Inter"],
+                        "h3": ["Inter"],
+                        "label-caps": ["Space Grotesk"],
+                        "h2": ["Inter"],
+                        "body-lg": ["Public Sans"],
+                        "body-md": ["Public Sans"]
+                    },
+                    "fontSize": {
+                        "data-mono": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "h2": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .dna-gradient {
+            background: linear-gradient(135deg, #00687a 0%, #4cd7f6 100%);
+        }
+        .deep-glow {
+            box-shadow: 0 10px 30px -10px rgba(0, 104, 122, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-background selection:bg-secondary-container">
+<!-- TopAppBar -->
+<header class="bg-white/80 dark:bg-slate-950/80 backdrop-blur-md font-inter antialiased border-b border-slate-200 dark:border-slate-800 flat no shadows flex justify-between items-center px-6 py-3 w-full docked full-width top-0 sticky z-40">
+<div class="flex items-center gap-4">
+<span class="text-xl font-bold tracking-tight text-slate-900 dark:text-slate-50">VoteSmart DNA</span>
+</div>
+<div class="flex-1 max-w-xl mx-8">
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-secondary/50 text-sm" placeholder="Search simulations..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-slate-50 transition-colors text-slate-500">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 rounded-full hover:bg-slate-50 transition-colors text-teal-600">
+<span class="material-symbols-outlined" data-icon="dna">genetics</span>
+</button>
+<button class="p-2 rounded-full hover:bg-slate-50 transition-colors text-slate-500">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<div class="h-8 w-8 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant">
+<img alt="Administrator Profile" class="w-full h-full object-cover" data-alt="professional portrait of a high-level government administrator in a modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCN5F94pAElf9QBdhWu3FiflkqZqrEW_uQrAHHw2LNs2_VGZCicPEFU1k6ybxIvSilubRH_-fiRcOr6p1pENTuHZ8dfZe3HN4t4c4iYY-0KFkAZqIsvLTDPPWxNTGM-5teM_lD8d3NFLJMtnDNDqSiZOJZiNYri7syaNeZoOdmN8FOshvlSm24MrmrD-qRF-o6LrwuwDEKYA4B70vg37C01lwkALFK9jd5mXXkERBzLN-Eso54kU0ULXmK-nzhBo4g8omHVghWfbwPe"/>
+</div>
+</div>
+</header>
+<div class="flex">
+<!-- SideNavBar -->
+<aside class="bg-slate-50 dark:bg-slate-950 h-screen w-64 fixed left-0 top-0 overflow-y-auto border-r border-slate-200 dark:border-slate-800 flex flex-col h-full py-6 px-4 space-y-8 z-30 pt-20">
+<div class="px-2">
+<div class="flex items-center gap-3 mb-1">
+<div class="w-8 h-8 rounded-lg bg-secondary flex items-center justify-center text-white">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">biotech</span>
+</div>
+<div>
+<h2 class="text-lg font-black text-slate-900 dark:text-slate-50 leading-none">Simulate</h2>
+<p class="text-[10px] uppercase tracking-widest text-slate-500 font-bold mt-1">AI Governance v2.1</p>
+</div>
+</div>
+</div>
+<nav class="space-y-1">
+<a class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium transition-all text-slate-600 dark:text-slate-400 hover:text-teal-600 dark:hover:text-teal-400 hover:bg-slate-100 dark:hover:bg-slate-900/50 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+                    Dashboard
+                </a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium transition-all text-teal-700 dark:text-teal-300 bg-teal-50 dark:bg-teal-900/30 border-r-4 border-teal-600 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="biotech">biotech</span>
+                    Simulations
+                </a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium transition-all text-slate-600 dark:text-slate-400 hover:text-teal-600 dark:hover:text-teal-400 hover:bg-slate-100 dark:hover:bg-slate-900/50 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="query_stats">query_stats</span>
+                    DNA Segments
+                </a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium transition-all text-slate-600 dark:text-slate-400 hover:text-teal-600 dark:hover:text-teal-400 hover:bg-slate-100 dark:hover:bg-slate-900/50 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="ballot">ballot</span>
+                    Ballot Box
+                </a>
+<a class="flex items-center gap-3 px-3 py-2.5 text-sm font-medium transition-all text-slate-600 dark:text-slate-400 hover:text-teal-600 dark:hover:text-teal-400 hover:bg-slate-100 dark:hover:bg-slate-900/50 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="crisis_alert">crisis_alert</span>
+                    Intelligence
+                </a>
+</nav>
+<div class="pt-4">
+<button class="w-full py-3 bg-secondary text-white rounded-xl font-bold flex items-center justify-center gap-2 active:scale-[0.98] duration-200 deep-glow">
+<span class="material-symbols-outlined text-sm">play_arrow</span>
+                    Run Simulation
+                </button>
+</div>
+<div class="mt-auto pt-8 border-t border-slate-200">
+<a class="flex items-center gap-3 px-3 py-2 text-sm text-slate-500 hover:text-secondary" href="#">
+<span class="material-symbols-outlined" data-icon="help_center">help_center</span>
+                    Support
+                </a>
+<a class="flex items-center gap-3 px-3 py-2 text-sm text-slate-500 hover:text-secondary" href="#">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+                    Documentation
+                </a>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="ml-64 flex-1 p-margin">
+<div class="max-w-6xl mx-auto space-y-gutter">
+<!-- Hero Section: Democracy Score -->
+<section class="relative overflow-hidden rounded-3xl bg-primary-container p-xl text-white">
+<div class="absolute inset-0 opacity-20">
+<div class="absolute top-0 right-0 w-96 h-96 dna-gradient blur-3xl -mr-20 -mt-20"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-secondary-fixed-dim blur-3xl -ml-20 -mb-20"></div>
+</div>
+<div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-xl">
+<div class="space-y-md text-center md:text-left max-w-xl">
+<span class="inline-block px-3 py-1 bg-secondary/20 border border-secondary/30 rounded-full text-secondary-fixed-dim font-data-mono text-xs uppercase tracking-widest">Simulation Analysis Complete</span>
+<h1 class="font-h1 text-h1 leading-tight">Post-Simulation <br/><span class="text-secondary-fixed-dim">Impact Dashboard</span></h1>
+<p class="text-body-lg text-slate-400">Your role as "Civic Orchestrator" has been processed. The simulation reflects a robust structural integrity with minor fluctuations in voter sentiment.</p>
+</div>
+<div class="relative flex items-center justify-center">
+<svg class="w-64 h-64 transform -rotate-90">
+<circle class="text-slate-800" cx="128" cy="128" fill="transparent" r="110" stroke="currentColor" stroke-width="12"></circle>
+<circle class="text-secondary-fixed-dim drop-shadow-[0_0_8px_rgba(76,215,246,0.6)]" cx="128" cy="128" fill="transparent" r="110" stroke="currentColor" stroke-dasharray="691" stroke-dashoffset="152" stroke-width="12"></circle>
+</svg>
+<div class="absolute flex flex-col items-center">
+<span class="font-h1 text-6xl font-black">78</span>
+<span class="font-label-caps text-slate-400">OF 100</span>
+</div>
+<div class="absolute -bottom-4 bg-white text-primary px-4 py-2 rounded-full font-bold text-sm shadow-xl flex items-center gap-2">
+<span class="material-symbols-outlined text-teal-600" style="font-variation-settings: 'FILL' 1;">verified</span>
+                                Democracy Score
+                            </div>
+</div>
+</div>
+</section>
+<!-- Impact Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Influence Impact -->
+<div class="bg-white rounded-2xl p-md border border-outline-variant hover:border-secondary transition-colors group">
+<div class="flex justify-between items-start mb-sm">
+<div class="p-2 bg-secondary/10 rounded-lg text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">insights</span>
+</div>
+<span class="text-error font-bold text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">trending_up</span>
+                                +2.4%
+                            </span>
+</div>
+<h3 class="font-h3 text-xl mb-base">Influence Impact</h3>
+<p class="text-on-surface-variant text-sm mb-md">AI-driven predictive accuracy across simulation segments.</p>
+<div class="flex items-end gap-2">
+<span class="text-3xl font-black text-on-surface">80%</span>
+<span class="text-slate-400 text-sm mb-1">accuracy rating</span>
+</div>
+<div class="mt-md h-1.5 w-full bg-slate-100 rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[80%] rounded-full"></div>
+</div>
+</div>
+<!-- Participation -->
+<div class="bg-white rounded-2xl p-md border border-outline-variant hover:border-secondary transition-colors">
+<div class="flex justify-between items-start mb-sm">
+<div class="p-2 bg-teal-50 rounded-lg text-teal-600">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">how_to_vote</span>
+</div>
+<span class="text-teal-600 font-bold text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">check_circle</span>
+                                Target Met
+                            </span>
+</div>
+<h3 class="font-h3 text-xl mb-base">Participation</h3>
+<p class="text-on-surface-variant text-sm mb-md">Projected voter turnout boost across simulated districts.</p>
+<div class="flex items-end gap-2">
+<span class="text-3xl font-black text-on-surface">+0.5%</span>
+<span class="text-slate-400 text-sm mb-1">turnout boost</span>
+</div>
+<div class="mt-md flex gap-1">
+<div class="h-4 w-full bg-teal-100 rounded-sm"></div>
+<div class="h-4 w-full bg-teal-200 rounded-sm"></div>
+<div class="h-4 w-full bg-teal-300 rounded-sm"></div>
+<div class="h-4 w-full bg-teal-400 rounded-sm"></div>
+<div class="h-4 w-1/2 bg-slate-100 rounded-sm"></div>
+</div>
+</div>
+<!-- What If Analysis -->
+<div class="glass-panel rounded-2xl p-md border border-secondary/20 relative overflow-hidden flex flex-col justify-between">
+<div class="absolute -right-4 -top-4 opacity-5">
+<span class="material-symbols-outlined text-9xl">psychology</span>
+</div>
+<div>
+<div class="flex justify-between items-center mb-sm">
+<h3 class="font-h3 text-xl">What If Analysis</h3>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+<p class="text-on-surface-variant text-sm">Toggle to simulate the impact of decentralizing the election authority data.</p>
+</div>
+<div class="mt-md p-3 bg-white/50 border border-white rounded-xl">
+<div class="flex items-center gap-3 text-xs text-secondary font-bold">
+<span class="material-symbols-outlined text-sm">bolt</span>
+                                HYPOTHETICAL RESULT
+                            </div>
+<p class="text-sm font-semibold text-on-surface mt-1">Score would adjust to 84 (+6.0)</p>
+</div>
+</div>
+</div>
+<!-- Featured Visualization: Civic DNA Map -->
+<section class="grid grid-cols-1 lg:grid-cols-5 gap-gutter">
+<div class="lg:col-span-3 bg-white rounded-3xl p-md border border-outline-variant relative overflow-hidden min-h-[400px] flex flex-col">
+<div class="absolute inset-0 pointer-events-none opacity-[0.03]">
+<img alt="abstract DNA background" class="w-full h-full object-cover" data-alt="abstract artistic visualization of DNA strands as interconnected geometric lines with soft blue and teal highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoAxvH-43PrOOiBJRiORhdRfUX3FJ9tOTmpiBkO8FbrXyFVPbh5V1MLNeMkiMRPCo-FPFtqHTzRnRuaFapMrtH_6Fw2Ycu-akSwfKkNzGKVrOY2U6wW5nSxtwShOl5l9FOnXSkO_jTqUi7aSNb-JTJj9VSQ4bJ5UAD142C0C6CHTmWYO6BxeWXOpQUH-dMFzWwCnEowE365413dkYI03uKvEVPybSCgAD5dkN4IuZthspNr46gdlpIUsMpFHZlpkRJ0eXhsH_EGf47"/>
+</div>
+<div class="relative z-10 space-y-md">
+<div class="flex justify-between items-end">
+<div>
+<h2 class="font-h2 text-h2">Civic DNA Map</h2>
+<p class="text-on-surface-variant">Real-time integrity vs. awareness metrics per segment.</p>
+</div>
+<div class="flex gap-4 font-label-caps">
+<div class="flex items-center gap-1.5"><div class="w-2 h-2 rounded-full bg-secondary"></div> Integrity</div>
+<div class="flex items-center gap-1.5"><div class="w-2 h-2 rounded-full bg-secondary-fixed-dim"></div> Awareness</div>
+</div>
+</div>
+<div class="flex-1 grid grid-cols-6 items-end gap-gutter pt-lg">
+<!-- Segment 1 -->
+<div class="space-y-2 group cursor-help">
+<div class="flex flex-col items-center gap-1">
+<div class="w-full bg-secondary h-48 rounded-t-lg relative">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 text-[10px] font-bold opacity-0 group-hover:opacity-100 transition-opacity">92%</div>
+</div>
+<div class="w-full bg-secondary-fixed-dim h-32 rounded-b-lg"></div>
+</div>
+<div class="text-center font-data-mono text-[10px] text-slate-500 uppercase">Urban A</div>
+</div>
+<!-- Segment 2 -->
+<div class="space-y-2 group cursor-help">
+<div class="flex flex-col items-center gap-1">
+<div class="w-full bg-secondary h-36 rounded-t-lg"></div>
+<div class="w-full bg-secondary-fixed-dim h-44 rounded-b-lg"></div>
+</div>
+<div class="text-center font-data-mono text-[10px] text-slate-500 uppercase">Rural X</div>
+</div>
+<!-- Segment 3 -->
+<div class="space-y-2 group cursor-help">
+<div class="flex flex-col items-center gap-1">
+<div class="w-full bg-secondary h-56 rounded-t-lg"></div>
+<div class="w-full bg-secondary-fixed-dim h-24 rounded-b-lg"></div>
+</div>
+<div class="text-center font-data-mono text-[10px] text-slate-500 uppercase">Sub-E</div>
+</div>
+<!-- Segment 4 -->
+<div class="space-y-2 group cursor-help">
+<div class="flex flex-col items-center gap-1">
+<div class="w-full bg-secondary h-28 rounded-t-lg"></div>
+<div class="w-full bg-secondary-fixed-dim h-40 rounded-b-lg"></div>
+</div>
+<div class="text-center font-data-mono text-[10px] text-slate-500 uppercase">Coastal</div>
+</div>
+<!-- Segment 5 -->
+<div class="space-y-2 group cursor-help">
+<div class="flex flex-col items-center gap-1">
+<div class="w-full bg-secondary h-44 rounded-t-lg"></div>
+<div class="w-full bg-secondary-fixed-dim h-36 rounded-b-lg"></div>
+</div>
+<div class="text-center font-data-mono text-[10px] text-slate-500 uppercase">Metro Z</div>
+</div>
+<!-- Segment 6 -->
+<div class="space-y-2 group cursor-help">
+<div class="flex flex-col items-center gap-1">
+<div class="w-full bg-secondary h-52 rounded-t-lg"></div>
+<div class="w-full bg-secondary-fixed-dim h-48 rounded-b-lg"></div>
+</div>
+<div class="text-center font-data-mono text-[10px] text-slate-500 uppercase">Global</div>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-2 space-y-gutter">
+<div class="bg-primary-container rounded-3xl p-md text-white flex flex-col justify-between h-full relative overflow-hidden group">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(0,104,122,0.4),transparent)]"></div>
+<div class="relative z-10">
+<h3 class="font-h3 text-xl mb-xs">Role Identification</h3>
+<p class="text-slate-400 text-sm">Simulation Role: Verified Legislator</p>
+<div class="mt-md p-md bg-white/5 rounded-2xl border border-white/10 flex items-center gap-4">
+<div class="w-16 h-16 rounded-full bg-slate-800 flex items-center justify-center border border-white/20">
+<span class="material-symbols-outlined text-3xl text-secondary-fixed-dim">id_card</span>
+</div>
+<div>
+<div class="text-xs uppercase tracking-tighter text-secondary-fixed-dim font-bold">Tier 1 Access</div>
+<div class="font-bold text-lg">ID: DNA-SIM-0982</div>
+</div>
+</div>
+</div>
+<div class="relative z-10 mt-xl space-y-sm">
+<button class="w-full py-3 bg-white text-primary rounded-xl font-bold hover:bg-slate-100 transition-all">Download Report</button>
+<button class="w-full py-3 border border-white/20 text-white rounded-xl font-bold hover:bg-white/10 transition-all">Review Protocol</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Actions -->
+<footer class="flex flex-col md:flex-row items-center justify-between gap-md py-xl border-t border-slate-200">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">help</span>
+</div>
+<div>
+<p class="font-bold">Need deeper insights?</p>
+<p class="text-sm text-slate-500">Contact the AI Governance support team for a full debrief.</p>
+</div>
+</div>
+<div class="flex gap-sm">
+<button class="px-6 py-3 border-2 border-primary text-primary rounded-xl font-bold flex items-center gap-2 hover:bg-primary hover:text-white transition-all active:scale-95">
+<span class="material-symbols-outlined text-sm">person_search</span>
+                            Try Another Role
+                        </button>
+<button class="px-6 py-3 bg-secondary text-white rounded-xl font-bold flex items-center gap-2 deep-glow hover:bg-secondary/90 transition-all active:scale-95">
+<span class="material-symbols-outlined text-sm">share</span>
+                            Share My DNA Score
+                        </button>
+</div>
+</footer>
+</div>
+</main>
+</div>
+</body></html>

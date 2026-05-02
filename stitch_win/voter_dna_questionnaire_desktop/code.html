@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&amp;family=Public+Sans:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#4cd7f6",
+                    "on-surface": "#0b1c30",
+                    "tertiary-container": "#2a1700",
+                    "on-tertiary-fixed": "#2a1700",
+                    "surface-variant": "#d3e4fe",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "secondary": "#00687a",
+                    "primary": "#000000",
+                    "on-tertiary-container": "#b87500",
+                    "inverse-primary": "#bec6e0",
+                    "on-primary-fixed": "#131b2e",
+                    "on-primary": "#ffffff",
+                    "inverse-on-surface": "#eaf1ff",
+                    "secondary-container": "#57dffe",
+                    "on-primary-container": "#7c839b",
+                    "on-secondary-fixed-variant": "#004e5c",
+                    "on-secondary-fixed": "#001f26",
+                    "on-background": "#0b1c30",
+                    "outline": "#76777d",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#006172",
+                    "tertiary-fixed-dim": "#ffb95f",
+                    "primary-container": "#131b2e",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#d3e4fe",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "error": "#ba1a1a",
+                    "primary-fixed": "#dae2fd",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#213145",
+                    "tertiary": "#000000",
+                    "secondary-fixed": "#acedff",
+                    "on-error": "#ffffff",
+                    "background": "#f8f9ff",
+                    "surface-dim": "#cbdbf5",
+                    "surface-tint": "#565e74",
+                    "outline-variant": "#c6c6cd",
+                    "surface-bright": "#f8f9ff",
+                    "on-surface-variant": "#45464d",
+                    "surface": "#f8f9ff",
+                    "surface-container": "#e5eeff",
+                    "surface-container-low": "#eff4ff",
+                    "tertiary-fixed": "#ffddb8",
+                    "surface-container-high": "#dce9ff",
+                    "primary-fixed-dim": "#bec6e0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "40px",
+                    "margin": "32px",
+                    "xl": "64px",
+                    "xs": "8px",
+                    "md": "24px",
+                    "gutter": "24px",
+                    "base": "4px",
+                    "sm": "16px"
+            },
+            "fontFamily": {
+                    "data-mono": ["Space Grotesk"],
+                    "h1": ["Inter"],
+                    "h3": ["Inter"],
+                    "label-caps": ["Space Grotesk"],
+                    "h2": ["Inter"],
+                    "body-lg": ["Public Sans"],
+                    "body-md": ["Public Sans"]
+            },
+            "fontSize": {
+                    "data-mono": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "h2": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .simulation-glow:hover {
+            box-shadow: 0 0 20px -5px rgba(0, 104, 122, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-background min-h-screen flex flex-col">
+<!-- TopAppBar from JSON -->
+<header class="bg-white/80 dark:bg-slate-950/80 backdrop-blur-md text-teal-600 dark:text-teal-400 font-inter antialiased docked full-width top-0 sticky z-40 border-b border-slate-200 dark:border-slate-800 flat no shadows flex justify-between items-center px-6 py-3 w-full">
+<div class="flex items-center gap-4">
+<span class="text-xl font-bold tracking-tight text-slate-900 dark:text-slate-50">VoteSmart DNA</span>
+<div class="h-6 w-[1px] bg-outline-variant mx-2"></div>
+<div class="hidden md:flex gap-6 items-center">
+<span class="text-teal-600 dark:text-teal-400 font-semibold border-b-2 border-teal-600 cursor-pointer">Questionnaire</span>
+<span class="text-slate-500 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-900 transition-colors px-2 py-1 rounded cursor-pointer">Simulations</span>
+<span class="text-slate-500 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-900 transition-colors px-2 py-1 rounded cursor-pointer">Ballot Box</span>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex gap-2">
+<button class="p-2 rounded-full hover:bg-slate-50 dark:hover:bg-slate-900 transition-colors material-symbols-outlined" data-icon="notifications">notifications</button>
+<button class="p-2 rounded-full hover:bg-slate-50 dark:hover:bg-slate-900 transition-colors material-symbols-outlined" data-icon="dna">dna</button>
+<button class="p-2 rounded-full hover:bg-slate-50 dark:hover:bg-slate-900 transition-colors material-symbols-outlined" data-icon="settings">settings</button>
+</div>
+<img alt="Administrator Profile" class="w-8 h-8 rounded-full border border-outline-variant" data-alt="Professional headshot of a middle-aged male administrator in a modern office setting, clean lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZuv3JADAJPEsJlIX5I4TJ3O7Obf6yQPrlM4phpJo2VkblM7eutwxRBZBNbh_NC0ecMKiz7Hd25BR-QPekN6AoLT7nAgf8EEXVzkL3XWs7T0lPzprIC97F0QXC1Y7pe4mWAvIP9Q8D7FSuAxD0PPCNTTqYZUQc-RCMU561atY2eJf9C7jBBb3OLOZBYcNLNYmStdwxfjvS50kfDXTuI0s_Qz05PGmtDASmtLW2694WQVTabfYjelPisYn8lOuqD8vnJuu9B8KvOrgz"/>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center py-xl px-margin">
+<div class="max-w-6xl w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Questionnaire Section (8 Columns) -->
+<div class="lg:col-span-8 flex flex-col space-y-md">
+<!-- Progress Header -->
+<div class="space-y-xs">
+<div class="flex justify-between items-end">
+<span class="font-label-caps text-label-caps text-secondary uppercase">Step 2 of 5</span>
+<span class="font-data-mono text-data-mono text-on-surface-variant">40% Complete</span>
+</div>
+<div class="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full w-[40%] bg-secondary rounded-full"></div>
+</div>
+</div>
+<!-- Question Area -->
+<div class="pt-sm">
+<h1 class="font-h1 text-h1 text-on-surface mb-md">How do you typically consume news about elections?</h1>
+</div>
+<!-- Options Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-sm">
+<!-- Option 1 -->
+<button class="group relative flex flex-col items-start p-md bg-white border border-outline-variant rounded-xl text-left transition-all hover:border-secondary simulation-glow active:scale-[0.98]">
+<div class="mb-sm p-3 bg-secondary-container/30 rounded-lg text-secondary group-hover:bg-secondary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="share">share</span>
+</div>
+<span class="font-h3 text-body-lg font-semibold text-on-surface mb-base">Social Media Feeds</span>
+<p class="text-on-surface-variant text-sm">X (Twitter), Facebook, TikTok, or Instagram updates</p>
+</button>
+<!-- Option 2 -->
+<button class="group relative flex flex-col items-start p-md bg-white border-2 border-secondary rounded-xl text-left transition-all simulation-glow active:scale-[0.98]">
+<div class="absolute top-4 right-4 text-secondary">
+<span class="material-symbols-outlined" data-icon="check_circle" data-weight="fill">check_circle</span>
+</div>
+<div class="mb-sm p-3 bg-secondary rounded-lg text-white">
+<span class="material-symbols-outlined text-3xl" data-icon="newspaper">newspaper</span>
+</div>
+<span class="font-h3 text-body-lg font-semibold text-on-surface mb-base">Trusted News Portals</span>
+<p class="text-on-surface-variant text-sm">Mainstream media, investigative journals, or official apps</p>
+</button>
+<!-- Option 3 -->
+<button class="group relative flex flex-col items-start p-md bg-white border border-outline-variant rounded-xl text-left transition-all hover:border-secondary simulation-glow active:scale-[0.98]">
+<div class="mb-sm p-3 bg-secondary-container/30 rounded-lg text-secondary group-hover:bg-secondary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="forum">forum</span>
+</div>
+<span class="font-h3 text-body-lg font-semibold text-on-surface mb-base">Personal Discussions</span>
+<p class="text-on-surface-variant text-sm">Conversations with friends, family, or community leaders</p>
+</button>
+<!-- Option 4 -->
+<button class="group relative flex flex-col items-start p-md bg-white border border-outline-variant rounded-xl text-left transition-all hover:border-secondary simulation-glow active:scale-[0.98]">
+<div class="mb-sm p-3 bg-secondary-container/30 rounded-lg text-secondary group-hover:bg-secondary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="visibility_off">visibility_off</span>
+</div>
+<span class="font-h3 text-body-lg font-semibold text-on-surface mb-base">I don't follow news closely</span>
+<p class="text-on-surface-variant text-sm">Prefer to avoid active news consumption or find it overwhelming</p>
+</button>
+</div>
+</div>
+<!-- Context Side Panel (4 Columns) -->
+<aside class="lg:col-span-4 flex flex-col">
+<div class="glass-panel border border-white/40 rounded-xl overflow-hidden shadow-sm flex-grow flex flex-col">
+<div class="h-48 relative overflow-hidden">
+<img alt="Digital Information Flow" class="w-full h-full object-cover" data-alt="Abstract digital visualization of data nodes connecting across a dark blue grid, cyber security and information flow aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBt8g_ZRtt7anmBqhQhHUKFAoMyzDnjxpDJSWS1yPXrPa78SB6z-SiJFBP49ZK3RNJCGWRp4glz0rJj3FNFGc2s6WVQZQYx1BPRDt4113IfEzysjHdv-EW8BmZ0NpCU6ctgmZDvO7VzJF1rxYHL6GztueeNEogIHtMx2o-Oy0_r2J3pKn1xBkfbrpxa_Pk32-CKrfyL6_-an-J1L37ok2ijDwWW1Zphb5OqdQGOxWy3yt8OiO7nIhhD9Cyz1ext9831enq8xdOuhvX"/>
+<div class="absolute inset-0 bg-gradient-to-t from-white/90 to-transparent"></div>
+</div>
+<div class="p-md space-y-sm flex-grow">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined" data-icon="info">info</span>
+<span class="font-label-caps text-label-caps uppercase tracking-widest">Why this matters?</span>
+</div>
+<h3 class="font-h3 text-on-surface">Information Hygiene</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            Your news consumption habits significantly influence your **Voter DNA**. Understanding whether you lean on peer-to-peer discussions or algorithmic feeds helps our AI simulation predict susceptibility to misinformation and echo-chamber effects.
+                        </p>
+<div class="p-sm bg-secondary-container/10 border-l-4 border-secondary rounded-r-lg">
+<p class="text-xs font-medium text-secondary">PRO TIP: Diverse information sources typically result in a more resilient civic profile.</p>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer Navigation -->
+<footer class="bg-white border-t border-outline-variant px-margin py-sm sticky bottom-0 z-40">
+<div class="max-w-6xl mx-auto flex justify-between items-center w-full">
+<button class="flex items-center gap-2 px-md py-3 text-on-surface font-semibold hover:bg-surface-container transition-all rounded-lg active:scale-95">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+                Back
+            </button>
+<div class="flex items-center gap-md">
+<span class="hidden sm:block text-on-surface-variant text-sm italic">Changes are saved automatically</span>
+<button class="flex items-center gap-2 px-xl py-3 bg-secondary text-white font-bold rounded-lg hover:bg-secondary/90 shadow-lg shadow-secondary/20 transition-all active:scale-95">
+                    Continue
+                    <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</footer>
+</body></html>
